@@ -1,5 +1,40 @@
 # Retail Sales Analytics — Power BI
 
+[![CI](https://github.com/dudxzz-25/retail-sales-analytics-powerbi/actions/workflows/ci.yml/badge.svg)](https://github.com/dudxzz-25/retail-sales-analytics-powerbi/actions/workflows/ci.yml)
+
+An end-to-end business intelligence case study for retail sales, profitability, customer behavior and commercial targets using synthetic data.
+
+![Executive dashboard](screenshots/final-refinement/Vis%C3%A3o%20Geral%20Executiva.png)
+
+## Business questions addressed
+
+- How are revenue, profit, margin and average order value evolving?
+- Which products, categories, channels and regions contribute most to results?
+- How do actual sales compare with targets by store and period?
+- Which customer segments and markets drive revenue?
+
+## Deliverables and results
+
+Power Query cleaning, dimensional star schema, DAX measures, four interactive report pages and validation documentation. The demonstration includes 15,485 valid sales rows after deduplication, 2,500 synthetic customers, 120 products, 12 stores and 288 monthly target records. These are demo dataset figures, not real client outcomes.
+
+**Stack:** Power BI Desktop, Power Query, DAX, PBIP, dimensional modeling.
+
+## Open the report
+
+Clone the repository and open `Retail Sales Analytics.pbix` in Power BI Desktop, or open `Retail Sales Analytics.pbip` to inspect the version-controlled model. If refreshing on another computer, update the Power Query source paths to the local `data/raw` folder.
+
+Technical references: [DAX measures](docs/DAX_MEASURES.md), [data model](docs/MODELO_DADOS.md), [validation and insights](docs/INSIGHTS_VALIDACAO.md).
+
+**Scope:** synthetic data; report labels and detailed technical documents remain in Portuguese. CI checks project structure, not live Power BI calculations.
+
+[Leia a documentação em português](#português-brasil)
+
+---
+
+## Português (Brasil)
+
+# Retail Sales Analytics — Power BI
+
 <p align="center">
   <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-Portfolio-F2C811?logo=powerbi&logoColor=black">
   <img alt="DAX" src="https://img.shields.io/badge/DAX-Measures-6B46C1">
