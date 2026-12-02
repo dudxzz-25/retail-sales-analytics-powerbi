@@ -34,3 +34,11 @@ Execute estas etapas antes da modelagem:
 1. Data como data.
 2. LojaID como inteiro.
 3. MetaReceita e MetaLucro como decimal/moeda.
+
+
+## Reproduzir em outro computador
+
+1. Clone o repositório e abra o PBIP no Power BI Desktop.
+2. Em Transformar dados, ajuste as etapas de origem File.Contents para os CSVs de data/raw no seu computador (preferencialmente usando um parâmetro de pasta).
+3. Atualize todas as consultas e confira os totais de INSIGHTS_VALIDACAO.md.
+4. Não publique credenciais nem caminhos de rede corporativos. Valide permissões e RLS separadamente se adaptar o projeto para dados reais.
