@@ -281,3 +281,7 @@ Este projeto foi desenvolvido para demonstrar, na prática, competências em:
 Desenvolvido por **Eduardo de Toledo Dias** como projeto de portfólio em Dados & BI.
 
 [Portfólio](https://dudxzz-25.github.io/portfolio-web/) · [GitHub](https://github.com/dudxzz-25) · [LinkedIn](https://www.linkedin.com/in/eduardo-de-toledo-dias-880b9834b/)
+
+## Segurança, qualidade e reprodução
+
+A base é sintética. O PBIP contém consultas com caminhos locais absolutos; após clonar, ajuste as origens em Power Query para a pasta data/raw do seu clone e atualize os dados no Power BI Desktop. A CI valida estrutura e sintaxe JSON, não executa DAX, refresh ou RLS. Confira os totais de docs/INSIGHTS_VALIDACAO.md e os quatro dashboards manualmente antes de publicar. Nunca inclua credenciais, caches, dados empresariais ou clientes reais.

@@ -4,6 +4,9 @@ on:
   push:
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -23,3 +26,12 @@ jobs:
         run: |
           grep -q "Receita Total" docs/DAX_MEASURES.md
           grep -q "Crescimento YoY" docs/DAX_MEASURES.md
+
+      - name: Validate report JSON syntax
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          for path in Path("Retail Sales Analytics.Report").rglob("*.json"):
+              json.loads(path.read_text(encoding="utf-8-sig"))
+          PY
